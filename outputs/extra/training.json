@@ -1,0 +1,55 @@
+{
+  "champion_version": "1",
+  "runs_by_validation_mae": [
+    {
+      "run_name": "rf-trees-300-depth-14",
+      "run_id": "928bd5e844e242ec89b9eb589a81dca1",
+      "model_uri": "models:/m-17db43d8c3f143baa5eafb6e6a7c9a3a",
+      "algorithm": "rf",
+      "val_mae": 0.3541625541125551,
+      "val_rmse": 0.5600561006930679,
+      "registered_version": "1"
+    },
+    {
+      "run_name": "rf-trees-200-depth-10",
+      "run_id": "0a3f267644bd4a57aadaf20910e9338f",
+      "model_uri": "models:/m-d54bdd3212f84216bbf098819b605a9e",
+      "algorithm": "rf",
+      "val_mae": 0.3544644360717903,
+      "val_rmse": 0.5565397500857897,
+      "registered_version": "2"
+    },
+    {
+      "run_name": "rf-trees-100-depth-6",
+      "run_id": "5e058e5f897447148f1c82083c7703aa",
+      "model_uri": "models:/m-0300b79625774af1b6b5fc3df2fada9c",
+      "algorithm": "rf",
+      "val_mae": 0.4022661282878062,
+      "val_rmse": 0.5886635890651936
+    },
+    {
+      "run_name": "ridge-alpha-0.1",
+      "run_id": "333f358267b842199a17d72230dc2c8e",
+      "model_uri": "models:/m-2c7f9df9a3414ba284a802d4a02508ba",
+      "algorithm": "ridge",
+      "val_mae": 2.0497245211592063,
+      "val_rmse": 2.899127864200589
+    },
+    {
+      "run_name": "ridge-alpha-10",
+      "run_id": "19eebbd016764a1eb6e56c4e5d9981d2",
+      "model_uri": "models:/m-8cddb4a97567408b977757437eaef94d",
+      "algorithm": "ridge",
+      "val_mae": 2.0566698830500085,
+      "val_rmse": 2.9383678059047575
+    },
+    {
+      "run_name": "ridge-alpha-1",
+      "run_id": "e5f32f20cf9b4377bd27406bfe60e320",
+      "model_uri": "models:/m-ae1452ac23d44e5da8ad2542d62e6527",
+      "algorithm": "ridge",
+      "val_mae": 2.060001298982159,
+      "val_rmse": 2.897597074304569
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "health": {
+    "status": "ok",
+    "model_version": "1"
+  },
+  "valid_request": 200,
+  "invalid_request": 422,
+  "predictions": [
+    15.733966666666705,
+    13.131233333333284,
+    32.428366666666676
+  ],
+  "model_sha256": "d2e7e800cca47c924082815a54b750d646f8937ae0953d9b26ee26054805ed2a"
+}

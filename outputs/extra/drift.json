@@ -1,0 +1,68 @@
+{
+  "model_version": "1",
+  "cohort_sizes": {
+    "train": 460,
+    "holdout_requests": 154,
+    "x6_eq_2_requests": 45
+  },
+  "request_ids": {
+    "holdout_requests": [
+      "d1a5233b-ee2c-4944-a005-d5eb40814801",
+      "da5bb95f-fd10-4235-9c2b-85b052c87feb",
+      "f16f1984-e5c2-41dd-b0f5-3849cb241348",
+      "14ee0254-06a1-4f93-822d-d8b390836372",
+      "ac9d4d6e-0474-42c0-8675-2b232a0066f5"
+    ],
+    "x6_eq_2_requests": [
+      "ce903ae5-1e91-420a-b584-e65e55af37f0",
+      "dee0d814-1201-4ee8-aeb3-38e690f66cf4"
+    ]
+  },
+  "x6_eq_2_shares": {
+    "train": 0.254348,
+    "holdout_requests": 0.292208,
+    "x6_eq_2_requests": 1.0
+  },
+  "total_variation": [
+    {
+      "feature": "X1",
+      "holdout_tv": 0.0932,
+      "shifted_tv": 0.1266
+    },
+    {
+      "feature": "X2",
+      "holdout_tv": 0.0932,
+      "shifted_tv": 0.1266
+    },
+    {
+      "feature": "X3",
+      "holdout_tv": 0.0469,
+      "shifted_tv": 0.094
+    },
+    {
+      "feature": "X4",
+      "holdout_tv": 0.0553,
+      "shifted_tv": 0.0519
+    },
+    {
+      "feature": "X5",
+      "holdout_tv": 0.0455,
+      "shifted_tv": 0.0242
+    },
+    {
+      "feature": "X6",
+      "holdout_tv": 0.0433,
+      "shifted_tv": 0.7457
+    },
+    {
+      "feature": "X7",
+      "holdout_tv": 0.0428,
+      "shifted_tv": 0.0937
+    },
+    {
+      "feature": "X8",
+      "holdout_tv": 0.0626,
+      "shifted_tv": 0.1345
+    }
+  ]
+}

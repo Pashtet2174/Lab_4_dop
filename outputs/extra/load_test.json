@@ -1,0 +1,31 @@
+{
+  "model_version": "1",
+  "instances_per_request": 3,
+  "warmup_requests": 8,
+  "runs": [
+    {
+      "concurrency": 1,
+      "requests": 200,
+      "successes": 200,
+      "failures": 0,
+      "errors": {},
+      "elapsed_seconds": 4.305,
+      "successful_requests_per_second": 46.455,
+      "p50_ms": 20.609,
+      "p95_ms": 26.951,
+      "max_ms": 43.409
+    },
+    {
+      "concurrency": 8,
+      "requests": 200,
+      "successes": 200,
+      "failures": 0,
+      "errors": {},
+      "elapsed_seconds": 13.923,
+      "successful_requests_per_second": 14.365,
+      "p50_ms": 464.196,
+      "p95_ms": 646.05,
+      "max_ms": 3023.946
+    }
+  ]
+}

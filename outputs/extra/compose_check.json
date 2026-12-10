@@ -1,0 +1,6 @@
+﻿{
+    "host_os":  "Microsoft Windows NT 10.0.26300.0",
+    "compose_version":  "5.8.1",
+    "mlflow_container_before":  "771f5e005e8910c4662d9056d560dd346f11b22f4706314808cc678b111edc7e",
+    "mlflow_container_after":  "a072763e1c40d83cbcf8b96a87183858e128e13572da34883af3bd673f7580cb"
+}

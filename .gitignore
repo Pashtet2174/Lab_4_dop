@@ -2,7 +2,5 @@
 __pycache__/
 *.pyc
 mlflow-data/
-exported_model/
 validation_predictions.csv
 screenshots/*
-outputs/

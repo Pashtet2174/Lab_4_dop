@@ -1,0 +1,43 @@
+{
+  "name": "energy-heating-regressor",
+  "model_version": "1",
+  "run_id": "928bd5e844e242ec89b9eb589a81dca1",
+  "algorithm": "rf",
+  "model_params": {
+    "algorithm": "rf",
+    "random_state": "42",
+    "dataset_rows": "768",
+    "n_train": "460",
+    "n_validation": "154",
+    "n_test": "154",
+    "target_variable": "Y1",
+    "excluded_target": "Y2",
+    "preprocessing_version": "energy-preprocessing-v1",
+    "preprocessing_definition": "numeric:median_imputer;categorical:most_frequent_imputer+onehot(handle_unknown=ignore)",
+    "n_estimators": "300",
+    "max_depth": "14"
+  },
+  "target_variable": "Y1",
+  "target_name": "Heating Load",
+  "features": [
+    "X1",
+    "X2",
+    "X3",
+    "X4",
+    "X5",
+    "X6",
+    "X7",
+    "X8"
+  ],
+  "excluded_from_features": [
+    "Y2"
+  ],
+  "preprocessing_version": "energy-preprocessing-v1",
+  "preprocessing_definition": "numeric:median_imputer;categorical:most_frequent_imputer+onehot(handle_unknown=ignore)",
+  "dataset_source": "https://archive.ics.uci.edu/dataset/242/energy+efficiency",
+  "dataset_sha256": "0089fcffc1415e41e2ff63730cca5280efe54fc43d722dfde1b0aaa808e35dc4",
+  "model_sha256": "d2e7e800cca47c924082815a54b750d646f8937ae0953d9b26ee26054805ed2a",
+  "split_random_state": 42,
+  "selection_metric": "val_mae",
+  "validation_mae": 0.3541625541125551
+}

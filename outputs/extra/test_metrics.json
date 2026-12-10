@@ -1,0 +1,7 @@
+{
+  "target_variable": "Y1",
+  "n_test": 154,
+  "test_mae": 0.380558658008655,
+  "test_rmse": 0.530616709325108,
+  "note": "Test set was evaluated after model selection; do not tune on this result."
+}

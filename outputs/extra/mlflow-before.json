@@ -1,0 +1,18 @@
+{
+  "experiment_id": "1",
+  "completed_run_ids": [
+    "0a3f267644bd4a57aadaf20910e9338f",
+    "19eebbd016764a1eb6e56c4e5d9981d2",
+    "333f358267b842199a17d72230dc2c8e",
+    "5e058e5f897447148f1c82083c7703aa",
+    "928bd5e844e242ec89b9eb589a81dca1",
+    "e5f32f20cf9b4377bd27406bfe60e320"
+  ],
+  "registered_versions": [
+    1,
+    2
+  ],
+  "champion_version": "1",
+  "champion_run_id": "928bd5e844e242ec89b9eb589a81dca1",
+  "validation_artifact_sha256": "40819018168d9a350e5221bdd4959d5d05c4f5959641dfb4c8d5752ecdd95fad"
+}
