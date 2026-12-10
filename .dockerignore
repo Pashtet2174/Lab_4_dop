@@ -1,0 +1,16 @@
+.venv
+__pycache__
+*.pyc
+.git
+mlflow-data
+mlartifacts
+mlflow.db
+data
+screenshots
+*.zip
+*.patch
+outputs/*
+!outputs/extra/
+outputs/extra/*
+!outputs/extra/exported_model/
+!outputs/extra/exported_model/**
